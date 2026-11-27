@@ -16,7 +16,7 @@
             //            {
             //                Console.WriteLine("Нямате право да гласувате!")
             //            }
-            //korigirane na greshkite:
+            //коригиране на грешките:
             int age = int.Parse(Console.ReadLine());
             if (age >= 18)
             {
@@ -68,7 +68,7 @@
             //• Месеци 9, 10, 11-> "Есен"
             //За всички останали числа изведете съобщение за грешка: "Невалиден месец!".
             //решение:
-            Console.WriteLine("Enter the month number (1-12):");
+            Console.WriteLine("Въведи номер на месец (1-12):");
             int month = int.Parse(Console.ReadLine());
             switch (month)
             {
@@ -134,7 +134,7 @@
 
              */
             //решение:
-            Console.WriteLine("Enter the speed of the car in km/h:");
+            Console.WriteLine("Въведи скоростта на автомобила в км/ч:");
             double speed = double.Parse(Console.ReadLine());
             if (speed <= 50.0)
             {
@@ -160,7 +160,7 @@
             При въвеждане на друг номер изведете: "Грешен номер на ден!".      
              */
             //решение:
-            Console.WriteLine("Enter the day number (1-7):");
+            Console.WriteLine("Въведи номер на ден (1-7):");
             int dayNumber = int.Parse(Console.ReadLine());
             switch (dayNumber)
             {
@@ -299,7 +299,7 @@
                     Console.WriteLine($"Area of circle: {circleArea:F2}");
                     break;
                 default:
-                    Console.WriteLine("Неизвестна фигура!");
+                    Console.WriteLine("Unknown shape!");
                     break;
             }
             #endregion
@@ -346,7 +346,7 @@
             При точки извън [0, 100] изведете съобщение: "Невалиден брой точки!".
              */
             //решение:
-            Console.WriteLine("Enter the score (0-100):");
+            Console.WriteLine("Въведи резултат (0-100):");
             int score2 = int.Parse(Console.ReadLine());
             if (score2 >= 90 && score2 <= 100)
             {
@@ -403,7 +403,7 @@
                     Console.WriteLine("100");
                     break;
                 default:
-                    Console.WriteLine("Неизвестна римска цифра!");
+                    Console.WriteLine("Unknown Roman numeral!");
                     break;
             }
             #endregion
